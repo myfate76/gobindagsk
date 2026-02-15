@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gobinda GSK - Motion Graphics & VFX Templates</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="png/flowers 11 (1).png" type="image/x-icon">
+</head>
+<body>
+    
+    <!-- Header -->
+    <header>
+        <h1 class="logo">Gobinda GSK</h1>
+        <!-- <p class="tagline-small">Alight Motion | After Effects</p> -->
+        <nav class="navbar">
+            <button class="menu-toggle">☰</button>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#free">Free Files</a></li>
+                <li><a href="#premium">Premium</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a id="loginLink" href="javascript:void(0)" onclick="openLoginModal()">Login</a></li>
+                <li><a id="subscribeLink" href="javascript:void(0)" onclick="openRegisterModal()">Subscribe</a></li>
+            </ul>
+        </nav>
+        <div id="userStatus" class="user-status">Not signed in</div>
+    </header>
+
+    <!-- Hero Section -->
+    <div id="home" class="hero">
+        <div class="hero-content">
+            <h1>Motion Graphics Master</h1>
+            <p class="tagline">Professional Alight Motion & After Effects Templates</p>
+            <p>High-quality project files, tutorials, and presets for creators</p>
+            <div class="hero-buttons">
+                <button class="btn-primary">Explore Projects</button>
+                <button class="btn-secondary" onclick="openRegisterModal()">Subscribe Now</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="video-showcase">
+                <iframe width="100%" height="300" src="https://www.youtube.com/embed/74qvxSkXLds" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="projects-section">
+        <h2>Latest Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-preview">
+                    <img src="png/IMG_20250327_110830_516 (1).jpg" alt="Project 1">
+                    <div class="overlay">
+                        <button class="view-btn">View Project</button>
+                    </div>
+                </div>
+                <h3>Epic Transition Pack</h3>
+                <p class="project-type">Alight Motion</p>
+                <div class="before-after">
+                    <span>Before/After</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-preview">
+                    <img src="png/IMG_20250505_131220_529 (1).jpg" alt="Project 2">
+                    <div class="overlay">
+                        <button class="view-btn">View Project</button>
+                    </div>
+                </div>
+                <h3>Text Animation Bundle</h3>
+                <p class="project-type">After Effects</p>
+                <div class="before-after">
+                    <span>Before/After</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-preview">
+                    <img src="png/IMG_20250618_133733_082.jpg" alt="Project 3">
+                    <div class="overlay">
+                        <button class="view-btn">View Project</button>
+                    </div>
+                </div>
+                <h3>Particle Effects Set</h3>
+                <p class="project-type">Alight Motion</p>
+                <div class="before-after">
+                    <span>Before/After</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Projects Section -->
+    <section id="free" class="free-section">
+        <h2>Free Project Files</h2>
+        <p class="section-desc">Download unlimited free templates and presets</p>
+        <div class="free-grid">
+            <div class="free-card">
+                <div class="icon">📁</div>
+                <h3>Smooth Transition</h3>
+                <p>5 professional transitions for Alight Motion</p>
+                <button class="download-btn" onclick="alert('Download started!')">⬇ Download</button>
+            </div>
+
+            <div class="free-card">
+                <div class="icon">🎨</div>
+                <h3>Neon Text Presets</h3>
+                <p>10 eye-catching text animation presets</p>
+                <button class="download-btn" onclick="alert('Download started!')">⬇ Download</button>
+            </div>
+
+            <div class="free-card">
+                <div class="icon">✨</div>
+                <h3>Light Effects Pack</h3>
+                <p>15 professional light effects and overlays</p>
+                <button class="download-btn" onclick="alert('Download started!')">⬇ Download</button>
+            </div>
+
+            <div class="free-card">
+                <div class="icon">🎬</div>
+                <h3>Intro Templates</h3>
+                <p>3 customizable intro templates</p>
+                <button class="download-btn" onclick="alert('Download started!')">⬇ Download</button>
+            </div>
+
+            <div class="free-card">
+                <div class="icon">🔊</div>
+                <h3>Sound Effects</h3>
+                <p>20 royalty-free SFX for your projects</p>
+                <button class="download-btn" onclick="alert('Download started!')">⬇ Download</button>
+            </div>
+
+            <div class="free-card">
+                <div class="icon">🌟</div>
+                <h3>Color Grading LUTs</h3>
+                <p>8 professional color grading presets</p>
+                <button class="download-btn" onclick="alert('Download started!')">⬇ Download</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Premium Section -->
+    <section id="premium" class="premium-section">
+        <h2>Premium Collections</h2>
+        <p class="section-desc">Professional-grade templates and resources</p>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-badge">Best Seller</div>
+                <img src="png/IMG_20250618_133743_688.jpg" alt="Product 1">
+                <h3>Complete Motion Pack</h3>
+                <p class="price">$29.99</p>
+                <p class="desc">100+ transitions, effects, and presets</p>
+                <ul class="features">
+                    <li>✓ 100+ Templates</li>
+                    <li>✓ Full Source Files</li>
+                    <li>✓ Lifetime Updates</li>
+                    <li>✓ Premium Support</li>
+                </ul>
+                <button class="purchase-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card featured">
+                <div class="product-badge">Most Popular</div>
+                <img src="png/IMG_20250618_133745_750.jpg" alt="Product 2">
+                <h3>Text Animation Pro</h3>
+                <p class="price">$19.99</p>
+                <p class="desc">50+ advanced text effects</p>
+                <ul class="features">
+                    <li>✓ 50+ Animations</li>
+                    <li>✓ Easy Customization</li>
+                    <li>✓ HD Quality</li>
+                    <li>✓ Tutorial Included</li>
+                </ul>
+                <button class="purchase-btn">Buy Now</button>
+            </div>
+
+            <div class="product-card">
+                <div class="product-badge">New</div>
+                <img src="png/IMG_20251225_162738_068 (1).jpg" alt="Product 3">
+                <h3>VFX Mastery Bundle</h3>
+                <p class="price">$39.99</p>
+                <p class="desc">Advanced VFX and particle effects</p>
+                <ul class="features">
+                    <li>✓ 150+ Effects</li>
+                    <li>✓ 4K Support</li>
+                    <li>✓ Video Tutorials</li>
+                    <li>✓ Community Access</li>
+                </ul>
+                <button class="purchase-btn">Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stat">
+            <h3>50K+</h3>
+            <p>Happy Users</p>
+        </div>
+        <div class="stat">
+            <h3>500+</h3>
+            <p>Projects Shared</p>
+        </div>
+        <div class="stat">
+            <h3>1M+</h3>
+            <p>Downloads</p>
+        </div>
+        <div class="stat">
+            <h3>10+</h3>
+            <p>Awards</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="about-content">
+            <h2>About Me</h2>
+            <p>I'm a professional motion graphics designer with expertise in Alight Motion and After Effects. For 5+ years, I've been creating stunning visual content and sharing my knowledge with the community.</p>
+            <p>My mission is to empower creators with professional-quality templates and resources at affordable prices.</p>
+            <div class="skills">
+                <div class="skill"><span class="icon">🎬</span> Alight Motion</div>
+                <div class="skill"><span class="icon">🎨</span> After Effects</div>
+                <div class="skill"><span class="icon">✨</span> VFX Design</div>
+                <div class="skill"><span class="icon">🎵</span> Motion Graphics</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <h2>Stay Updated</h2>
+        <p>Get new templates, tutorials, and exclusive deals in your inbox</p>
+        <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit" class="subscribe-btn">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <h2>Connect With Me</h2>
+        <div class="social-links">
+            <a href="https://www.youtube.com/@GobindaGSK" target="_blank" class="social-btn">YouTube</a>
+            <a href="https://www.instagram.com/gobinda_76" target="_blank" class="social-btn">Instagram</a>
+            <a href="mailto:contact@example.com" class="social-btn">Email</a>
+            <a href="#" target="_blank" class="social-btn">TikTok</a>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeLoginModal()">&times;</span>
+            <h2>Login</h2>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="username">Email</label>
+                    <input type="email" id="username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="login-btn">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeRegisterModal()">&times;</span>
+            <h2>Subscribe & Download</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="reg-username">Name</label>
+                    <input type="text" id="reg-username" name="reg-username" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-email">Email</label>
+                    <input type="email" id="reg-email" name="reg-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="reg-password">Password</label>
+                    <input type="password" id="reg-password" name="reg-password" required>
+                </div>
+                <button type="submit" class="register-btn">Create Account</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Gobinda GSK. All rights reserved. | Motion Graphics Creator</p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
